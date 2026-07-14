@@ -96,7 +96,7 @@ if destination_known == "Yes":
 
     destination = st.text_input(
         "📍 Destination",
-        placeholder="Example: South Korea"
+        placeholder="Example: Paris, France"
     )
 
 else:
