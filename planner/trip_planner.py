@@ -131,16 +131,28 @@ def plan_trip(
         transport_mode=transport_mode
     )
 
+
+
+
     st.markdown(plan)
+
     pdf_file = create_pdf(plan)
 
     with open(pdf_file, "rb") as file:
-     st.download_button(
-        label="📄 Download Travel Plan (PDF)",
-        data=file,
-        file_name="AI_Travel_Plan.pdf",
-        mime="application/pdf"
-    )
+     pdf_data = file.read()
+
+    st.download_button(
+      label="📄 Download Travel Plan (PDF)",
+      data=pdf_data,
+      file_name="AI_Travel_Plan.pdf",
+      mime="application/pdf",
+      on_click="ignore"
+)
+
+
+
+
+
 
     st.success("✅ Trip Planning Completed!")
     
