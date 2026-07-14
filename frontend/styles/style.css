@@ -1,0 +1,180 @@
+/* ======================================================
+   AI TRAVEL PLANNER - PREMIUM THEME
+====================================================== */
+
+/* ---------- Background ---------- */
+
+.stApp{
+    background: linear-gradient(135deg,#F5F9FF 0%,#EAF4FF 50%,#FFFFFF 100%);
+}
+
+/* ---------- Main Title ---------- */
+
+.main-title{
+    text-align:center;
+    font-size:54px;
+    font-weight:800;
+    color:#0F172A;
+    letter-spacing:1px;
+    margin-top:10px;
+    margin-bottom:8px;
+}
+
+/* ---------- Subtitle ---------- */
+
+.subtitle{
+    text-align:center;
+    color:#64748B;
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+/* ---------- Headings ---------- */
+
+h1,h2,h3,h4{
+    color:#1E3A8A;
+    font-weight:700;
+}
+
+/* ---------- Text ---------- */
+
+body,
+p,
+label,
+span{
+    color:#111827;
+}
+
+/* ---------- Text Input ---------- */
+
+.stTextInput input{
+    background:#FFFFFF;
+    color:#111827;
+    border:2px solid #D6E4F5;
+    border-radius:14px;
+}
+
+/* ---------- Text Area ---------- */
+
+.stTextArea textarea{
+    background:#FFFFFF;
+    color:#111827;
+    border:2px solid #D6E4F5;
+    border-radius:14px;
+}
+
+/* ---------- Number Input ---------- */
+
+.stNumberInput input{
+    background:#FFFFFF;
+    color:#111827;
+    border:2px solid #D6E4F5;
+    border-radius:14px;
+}
+
+/* ---------- Select Box ---------- */
+
+div[data-baseweb="select"] > div{
+    background:#FFFFFF;
+    border:2px solid #D6E4F5;
+    border-radius:14px;
+    min-height:50px;
+}
+
+/* ---------- Radio ---------- */
+
+.stRadio label{
+    color:#111827;
+}
+
+/* ---------- Button ---------- */
+
+.stButton>button{
+
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(90deg,#2563EB,#3B82F6);
+    color:white;
+    font-size:18px;
+    font-weight:700;
+    box-shadow:0 8px 20px rgba(37,99,235,0.25);
+    transition:0.3s;
+}
+
+.stButton>button:hover{
+
+    background:linear-gradient(90deg,#1D4ED8,#2563EB);
+    transform:translateY(-2px);
+}
+
+/* ---------- Metric ---------- */
+
+[data-testid="stMetric"]{
+
+    background:white;
+    padding:18px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+/* ---------- Info ---------- */
+
+.stInfo{
+
+    border-radius:14px;
+}
+
+/* ---------- Success ---------- */
+
+.stSuccess{
+
+    border-radius:14px;
+}
+
+/* ---------- Divider ---------- */
+
+hr{
+
+    border:1px solid #D6E4F5;
+}
+
+/* ---------- Markdown ---------- */
+
+.stMarkdown{
+
+    color:#111827;
+}
+
+.stMarkdown h1,
+.stMarkdown h2,
+.stMarkdown h3{
+
+    color:#1E3A8A;
+}
+
+.stMarkdown p,
+.stMarkdown li{
+
+    color:#111827;
+}
+
+/* ---------- Images ---------- */
+
+img{
+
+    border-radius:16px;
+}
+
+/* ---------- Footer ---------- */
+
+footer{
+
+    visibility:hidden;
+}
+
+header{
+
+    visibility:hidden;
+}
